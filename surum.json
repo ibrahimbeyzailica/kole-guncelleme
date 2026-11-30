@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "surum": 1795803142,
-  "tarih": "2026-11-27",
-  "not": "Düz duvardan başla: kolenin başladığı çizgi köşesiz, oval döner; ağ düzenleme aletleri (Parça sil, Yüzey sil, Delik doldur, Köprü); Diş çek; Diş çevresini düzelt ve Koleyi ütüle; görünümü tekerlek tuşu kaydırır",
+  "surum": 1795998078,
+  "tarih": "2026-11-30",
+  "not": "Serbest fırça ve Diş eti düzelt exocad ölçümlerine göre: basılı tutulan süreyle çalışır, Ctrl biçimi koruyarak, Ctrl+Shift pürüzsüzler, düzleştir fırçası; bukkal yüz ortası düzeltmesi",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 811624,
-      "ozet": "d42f8213ddc00500a1fd7fbb6c476214152e57d819a4fd445142ba46812292db"
+      "boyut": 841920,
+      "ozet": "0f6f0f27e61d90827b020ad8a235ab12e5e66124c997f3cf4b0b58c075a35881"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "e5a46183f79c62c6e6fd138d13f6cc181bf1cd8626cdebdadec8f1d977052780"
+      "ozet": "fc572cab097f9fdaafecfaf3e19cc2ea52a00d3c151f645ce2913d649c6a723b"
     },
     {
       "ad": "main.cjs",
@@ -70,5 +70,5 @@
       "ozet": "c54ebed6199d2896f23954dd4414f04a6798c3fb3e78baa63175725f1032cff8"
     }
   ],
-  "imza": "mzzDasznrmG2JPz0FXhOGQafMd7Noz5wSHrGcYo0s56GuByPEMESlB5+LppJbeTfd9HGP7LWmuEhLeuQxHYRBg=="
+  "imza": "aFMz4RnHu8SuwIC6D9hYszsdZmUKkL8l11cSu+R7Vh9NoNuw0TSmG9KmEvoA9+249FodH6tvFTsRgq858z8VCw=="
 }
