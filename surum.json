@@ -1,28 +1,28 @@
 {
   "v": 1,
-  "surum": 1796101676,
+  "surum": 1796132446,
   "tarih": "2026-12-01",
-  "not": "Sadeleşen paneller (kole ayarı, Kontrol, Pıhtı al/Parça sil/Ters üçgen kalktı, kopuk parçalar ve katlanmalar kendiliğinden düzelir), Eksilt için Şiddet, kement modelin dışından başlar, Serbest fırça yüzeyi izler, Diş eti düzelt sivri üçgen bırakmaz, kesit düzeltmesi, resimli malzeme/implant kartları, exocad'e giden dosya küçüldü, Sorun bildir'e görsel eklenebilir",
+  "not": "Serbest fırça exocad'deki gibi: ekleme sivri, eksiltme koni biçiminde, Diş eti düzelt dar keser; fırçadan sonra kendiliğinden ters üçgen yaması kapandı",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 858341,
-      "ozet": "b5cbbba0e78b1ecf8d3e195558dfdfb9048d8d73dcae4e30121f7dc48da72736"
+      "boyut": 858531,
+      "ozet": "4a50d32f71f3fc745757a2436c932b0ce8dfc24c622b1425dbfc1df965769446"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "06db20fd3f0f2d6a163e61556c2bae2f99c80edc6655798e332d9f19e1e273d2"
+      "ozet": "933c78dd9f630b8897d6dbbf70e09dc7632211ab6bc0d909119d16d9ee90d6fe"
     },
     {
       "ad": "main.cjs",
-      "boyut": 22712,
-      "ozet": "232e102b7743cd545d7ac2e534c8fc5ac3340b094ab422386298d5dc07222483"
+      "boyut": 23267,
+      "ozet": "653587053ed68cab84d194a94427207c99e1417c0186464fc4b061a63fff039c"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 4471,
-      "ozet": "0c1b2e326047028b9307f47f1ffc1ece5bae912d1f7074b6326ab4bcd9cc7408"
+      "boyut": 4568,
+      "ozet": "29e1b44a0784830d291e22d21ee4620a7eef5e400fd16bb7b40a88d962243330"
     },
     {
       "ad": "kasa.cjs",
@@ -36,8 +36,8 @@
     },
     {
       "ad": "lisans-kipi.cjs",
-      "boyut": 16438,
-      "ozet": "ae6b03230b01698f191a74c1a444d285161dfa5f53df5d955819e7584abf0937"
+      "boyut": 16827,
+      "ozet": "0c963bc36ab165067a4983430d763e8bdde5db344019a4e44ab96e22a571c1f9"
     },
     {
       "ad": "guncelle.cjs",
@@ -46,8 +46,8 @@
     },
     {
       "ad": "sorun.cjs",
-      "boyut": 6556,
-      "ozet": "36da9515e25cc640af47cbcc1364ddafae3f639b840a1058b167072991cc67bf"
+      "boyut": 6692,
+      "ozet": "935e4f474c4e787cc1d93b3c91257d4df158f0436000bd0137c4c7977edbdb7b"
     },
     {
       "ad": "sorun-git.cjs",
@@ -70,5 +70,5 @@
       "ozet": "c54ebed6199d2896f23954dd4414f04a6798c3fb3e78baa63175725f1032cff8"
     }
   ],
-  "imza": "Vf6KPDv1rRHHg9cWJ8qRRzd976ylbuHd6YW4VMD9AnaOQzj2SN6IKsKnf2ThD8krsoQpCHUE69NS8tVw2nmsCQ=="
+  "imza": "ch8Ew2uin4L6OJVbpfXHZ0/jTGWeZ5OOdb0W2QxmkhE3LB9JE9OMcxPI2Cnw/p+jotzPN4EkffrPYsmuu9HnCg=="
 }
