@@ -1,28 +1,28 @@
 {
   "v": 1,
-  "surum": 1795998078,
-  "tarih": "2026-11-30",
-  "not": "Serbest fırça ve Diş eti düzelt exocad ölçümlerine göre: basılı tutulan süreyle çalışır, Ctrl biçimi koruyarak, Ctrl+Shift pürüzsüzler, düzleştir fırçası; bukkal yüz ortası düzeltmesi",
+  "surum": 1796101676,
+  "tarih": "2026-12-01",
+  "not": "Sadeleşen paneller (kole ayarı, Kontrol, Pıhtı al/Parça sil/Ters üçgen kalktı, kopuk parçalar ve katlanmalar kendiliğinden düzelir), Eksilt için Şiddet, kement modelin dışından başlar, Serbest fırça yüzeyi izler, Diş eti düzelt sivri üçgen bırakmaz, kesit düzeltmesi, resimli malzeme/implant kartları, exocad'e giden dosya küçüldü, Sorun bildir'e görsel eklenebilir",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 841920,
-      "ozet": "0f6f0f27e61d90827b020ad8a235ab12e5e66124c997f3cf4b0b58c075a35881"
+      "boyut": 858341,
+      "ozet": "b5cbbba0e78b1ecf8d3e195558dfdfb9048d8d73dcae4e30121f7dc48da72736"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "fc572cab097f9fdaafecfaf3e19cc2ea52a00d3c151f645ce2913d649c6a723b"
+      "ozet": "06db20fd3f0f2d6a163e61556c2bae2f99c80edc6655798e332d9f19e1e273d2"
     },
     {
       "ad": "main.cjs",
-      "boyut": 23120,
-      "ozet": "31d88739270524b186a760f3c97483ca8008edd98c5910009d6e9424cba470f5"
+      "boyut": 22712,
+      "ozet": "232e102b7743cd545d7ac2e534c8fc5ac3340b094ab422386298d5dc07222483"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 4326,
-      "ozet": "ee2639dafaccb68c887e9446735fd55841807d4ebed8c89b26baf1e4467923bb"
+      "boyut": 4471,
+      "ozet": "0c1b2e326047028b9307f47f1ffc1ece5bae912d1f7074b6326ab4bcd9cc7408"
     },
     {
       "ad": "kasa.cjs",
@@ -36,8 +36,8 @@
     },
     {
       "ad": "lisans-kipi.cjs",
-      "boyut": 13396,
-      "ozet": "36394dd8062fb37d281a09f15a3104b8c8276aaeec4643fed5aa3297a4123742"
+      "boyut": 16438,
+      "ozet": "ae6b03230b01698f191a74c1a444d285161dfa5f53df5d955819e7584abf0937"
     },
     {
       "ad": "guncelle.cjs",
@@ -46,8 +46,8 @@
     },
     {
       "ad": "sorun.cjs",
-      "boyut": 6487,
-      "ozet": "30850352f534db1bc5e57bc79352b5e182dd3e7d487eeca1eb17b9d93d5d70bf"
+      "boyut": 6556,
+      "ozet": "36da9515e25cc640af47cbcc1364ddafae3f639b840a1058b167072991cc67bf"
     },
     {
       "ad": "sorun-git.cjs",
@@ -70,5 +70,5 @@
       "ozet": "c54ebed6199d2896f23954dd4414f04a6798c3fb3e78baa63175725f1032cff8"
     }
   ],
-  "imza": "aFMz4RnHu8SuwIC6D9hYszsdZmUKkL8l11cSu+R7Vh9NoNuw0TSmG9KmEvoA9+249FodH6tvFTsRgq858z8VCw=="
+  "imza": "Vf6KPDv1rRHHg9cWJ8qRRzd976ylbuHd6YW4VMD9AnaOQzj2SN6IKsKnf2ThD8krsoQpCHUE69NS8tVw2nmsCQ=="
 }
