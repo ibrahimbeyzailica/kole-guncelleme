@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "surum": 1796132446,
-  "tarih": "2026-12-01",
-  "not": "Serbest fırça exocad'deki gibi: ekleme sivri, eksiltme koni biçiminde, Diş eti düzelt dar keser; fırçadan sonra kendiliğinden ters üçgen yaması kapandı",
+  "surum": 1796210196,
+  "tarih": "2026-12-02",
+  "not": "U kemeri yenilendi: en derin yer dişin ortasında; V biçimli kolelerin yanları derinleşir, U biçimli dişlere dokunulmaz; yeni ayar U derinliği",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 858531,
-      "ozet": "4a50d32f71f3fc745757a2436c932b0ce8dfc24c622b1425dbfc1df965769446"
+      "boyut": 858977,
+      "ozet": "59f7ced964fa35d49a57833b5afa291191236205ea10de6b277cc2e3f8aad035"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "933c78dd9f630b8897d6dbbf70e09dc7632211ab6bc0d909119d16d9ee90d6fe"
+      "ozet": "1d8283c38db261137f493454a862a47b1f2b90a2b359ac0612e77059b620f6ed"
     },
     {
       "ad": "main.cjs",
@@ -70,5 +70,5 @@
       "ozet": "c54ebed6199d2896f23954dd4414f04a6798c3fb3e78baa63175725f1032cff8"
     }
   ],
-  "imza": "ch8Ew2uin4L6OJVbpfXHZ0/jTGWeZ5OOdb0W2QxmkhE3LB9JE9OMcxPI2Cnw/p+jotzPN4EkffrPYsmuu9HnCg=="
+  "imza": "ahXRbXTkyXMy1oaYQ96Z2roJcYz7pO7xVnU7yMM/LBsIFBBaTBRdXpAKRiQS0zHswltzQS+6iw7p60OHcCXwCg=="
 }
