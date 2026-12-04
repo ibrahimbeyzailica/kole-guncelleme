@@ -1,28 +1,38 @@
 {
   "v": 1,
-  "surum": 1796309002,
-  "tarih": "2026-12-03",
-  "not": "Fırça eksiltmesi lekenin tamamında ve daha güçlü; Eksiltme genişliği, Eksiltme kenarı ve Eksiltme biçimi seçimi (Leke, Yuvarlak, Yumuşak, Keskin uç, Düz tepe); derin eksiltmede takılma giderildi; çizerek derinleştirme dişin doğal açısıyla ve kole açıkken de; diş profili tahmini (P)",
+  "surum": 1796390475,
+  "tarih": "2026-12-04",
+  "not": "Küçük iyileştirmeler.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 887487,
-      "ozet": "c4798b07178e14f36458d9959a94bb745ce942c554dc4eaa191a74edaff2ba12"
+      "boyut": 890204,
+      "ozet": "9035a888bb3ed09bc0dc8297da043b56d2d444252ccdc119ecc34cc38b50c7ec"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "c69c7a0f9dc33fd031afce6875bade3aeb96c506cb77f9a0c0ae5bb9e8952eb5"
+      "ozet": "895837fa5cdcec1d9db95780166d504d00f88fd103768bb1263693792861a78c"
     },
     {
       "ad": "main.cjs",
-      "boyut": 23267,
-      "ozet": "653587053ed68cab84d194a94427207c99e1417c0186464fc4b061a63fff039c"
+      "boyut": 25561,
+      "ozet": "86ee0fa5a7b3dfdbb8117d0484094359994dcecf3c3b9708be25438739898efc"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 4568,
-      "ozet": "29e1b44a0784830d291e22d21ee4620a7eef5e400fd16bb7b40a88d962243330"
+      "boyut": 4845,
+      "ozet": "1dc331032604a05f2e52b44dd4a4ee8b032663a3c85d7a6c22d0ea40e77f105b"
+    },
+    {
+      "ad": "gunluk.cjs",
+      "boyut": 9302,
+      "ozet": "5e376534a1d889ce13d08d6977541ba39e667e76803086bb8c2fc16976ee5a5c"
+    },
+    {
+      "ad": "sanal.cjs",
+      "boyut": 3707,
+      "ozet": "9f2c18537f0cd2e87dcc17ab90d45e9ebba7a8d6bd6885590fd098631809a5de"
     },
     {
       "ad": "kasa.cjs",
@@ -36,8 +46,8 @@
     },
     {
       "ad": "lisans-kipi.cjs",
-      "boyut": 16827,
-      "ozet": "0c963bc36ab165067a4983430d763e8bdde5db344019a4e44ab96e22a571c1f9"
+      "boyut": 19311,
+      "ozet": "81d2937c847ba4b16d7e23096639445525ebf1af3e1f9e0279c8310f9403be58"
     },
     {
       "ad": "guncelle.cjs",
@@ -66,9 +76,9 @@
     },
     {
       "ad": "lisans.html",
-      "boyut": 6980,
-      "ozet": "c54ebed6199d2896f23954dd4414f04a6798c3fb3e78baa63175725f1032cff8"
+      "boyut": 7073,
+      "ozet": "5a85cc35c2a62701f6890defd15369ccef89fee4dfb56eb573b49aef08a5bc45"
     }
   ],
-  "imza": "7dAxjAq8cfLFnyPzqYS+RZ7O7rSOZiB6CNcfOY4HzgFohXEQObbEYyo3Oslcrz8MYZ4fIBjdKIavqsCM1aGBBw=="
+  "imza": "AtkdM9bj3uudDYPfy4i6o/60LE5JH+LTlBG2R2SEPM5D37svwCrrHpTM0CHBySiH9uj41TSzRXDa2ZasTUAyCg=="
 }
