@@ -1,28 +1,28 @@
 {
   "v": 1,
-  "surum": 1796390475,
-  "tarih": "2026-12-04",
+  "surum": 1796465747,
+  "tarih": "2026-12-05",
   "not": "Küçük iyileştirmeler.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 890204,
-      "ozet": "9035a888bb3ed09bc0dc8297da043b56d2d444252ccdc119ecc34cc38b50c7ec"
+      "boyut": 893723,
+      "ozet": "cb01344bd20b9d4fff82902057e8d05d87960e1b829beff8eae28d0853dd0c62"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "895837fa5cdcec1d9db95780166d504d00f88fd103768bb1263693792861a78c"
+      "ozet": "4d1604550692b3b9bc57eaebcc990bd6b30879ca3eae904c17f90e507b88bc23"
     },
     {
       "ad": "main.cjs",
-      "boyut": 25561,
-      "ozet": "86ee0fa5a7b3dfdbb8117d0484094359994dcecf3c3b9708be25438739898efc"
+      "boyut": 25909,
+      "ozet": "72be6f9d78007d14343e702bb626b978775b008832c82d9c595ef3e7599c5fdb"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 4845,
-      "ozet": "1dc331032604a05f2e52b44dd4a4ee8b032663a3c85d7a6c22d0ea40e77f105b"
+      "boyut": 5047,
+      "ozet": "d70de2aa55bd18cb187fe71c99fe119331aed986daf3a4d5a4520f6d69bb0d1a"
     },
     {
       "ad": "gunluk.cjs",
@@ -70,6 +70,11 @@
       "ozet": "877d433a0f5cb0bdf7c1a5acfcd7a783357e95d6a8074f2a5807fae93e151b2f"
     },
     {
+      "ad": "exocad-kayit.cjs",
+      "boyut": 3988,
+      "ozet": "4286d9ca2ca1b646e2fbaa246c2d59fe565fa6755c5b28863180ae73c7f8982f"
+    },
+    {
       "ad": "giris.html",
       "boyut": 4521,
       "ozet": "5f21892adb0d3deaec7daeac01cbe427a9c372d769185e5303a2e0293a05088d"
@@ -80,5 +85,5 @@
       "ozet": "5a85cc35c2a62701f6890defd15369ccef89fee4dfb56eb573b49aef08a5bc45"
     }
   ],
-  "imza": "AtkdM9bj3uudDYPfy4i6o/60LE5JH+LTlBG2R2SEPM5D37svwCrrHpTM0CHBySiH9uj41TSzRXDa2ZasTUAyCg=="
+  "imza": "u7q/v1u+RSYJlq6dFLLRJJXNKvYkvsfr7+fmjCyj2EJkcHqsq42Jt1aEdzfCHpGM4a+w6WS4dALACFEnMtNEDg=="
 }
