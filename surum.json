@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "surum": 1796485709,
-  "tarih": "2026-12-05",
+  "surum": 1796585894,
+  "tarih": "2026-12-06",
   "not": "Küçük iyileştirmeler.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 900537,
-      "ozet": "313897e81daa1ef21a57b3b6c8ea2696bc2a352555e65c605798022e16317770"
+      "boyut": 906713,
+      "ozet": "cc93c6620b3e0d3b32ba284493e71b71a5d4b6cf6bfeb68e0c21deebfafba174"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "9524ff96b8528627c4942f2d861c4680a5cea6d7970c23231a829f662820b196"
+      "ozet": "e5f870a1116bd4bcbeb0923628c61b651f5ff6b3046d9f217abf2090f7944f6e"
     },
     {
       "ad": "main.cjs",
@@ -51,8 +51,8 @@
     },
     {
       "ad": "guncelle.cjs",
-      "boyut": 12078,
-      "ozet": "8c10bae741beeb2cd9e593e24e2819a324015a53a8eb29cab69c5c984f847398"
+      "boyut": 12345,
+      "ozet": "4cd38a957e5657f316db8fc942f006d2822ace0541fa79d1543722dc0e55b4cf"
     },
     {
       "ad": "sorun.cjs",
@@ -85,5 +85,5 @@
       "ozet": "87d5f039d6b672916047ed26b1986addaef4df5123061d927a1d58e1984d5e31"
     }
   ],
-  "imza": "6BdQacYrTiffieZa8NQbPCiaEo2k6j/9tk7KxOdmcgxYrXFGyeabYnjdCh8IChusSGXr32js19DKulBThFqVBA=="
+  "imza": "/wGK8ye89uAan5AGxfJBe8FVl2PyIaSeWUNQyRBHfETQmTcPCf74CQ39tntVNP8MWUfKy3PmrOS8gJjbjl57Bw=="
 }
