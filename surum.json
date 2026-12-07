@@ -1,33 +1,43 @@
 {
   "v": 1,
-  "surum": 1796651903,
+  "surum": 1796658746,
   "tarih": "2026-12-07",
-  "not": "Kole iyileştirmeleri.",
+  "not": "Küçük iyileştirmeler yapıldı.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 908158,
-      "ozet": "5ad90a4783479972333067607e3d0ea483de85cce1ba5a58f61d9c6dac02f5d9"
+      "boyut": 910320,
+      "ozet": "7fa14a5314281800b3a6b32cf569164ba2ad771dca711d0ae22183e912a62e98"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "771315a1d14dcb30d1bd4ae837433472dd4fceb2f2a4a285eb6777b0d27bb5d3"
+      "ozet": "40f59aeea459d7df7e30f8a52057f17b3bfa867dd870723b14824242cd86feab"
     },
     {
       "ad": "main.cjs",
-      "boyut": 25909,
-      "ozet": "72be6f9d78007d14343e702bb626b978775b008832c82d9c595ef3e7599c5fdb"
+      "boyut": 25916,
+      "ozet": "37c00cef6fd83341d853907d65206397eaeed27870432b65bc3016e768c86af8"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 5047,
-      "ozet": "d70de2aa55bd18cb187fe71c99fe119331aed986daf3a4d5a4520f6d69bb0d1a"
+      "boyut": 5474,
+      "ozet": "d0172cd1955e46e7a527c5bc54b12ca0e0da86ae0576b9b2ffb774cb18c4f648"
     },
     {
       "ad": "gunluk.cjs",
-      "boyut": 9302,
-      "ozet": "5e376534a1d889ce13d08d6977541ba39e667e76803086bb8c2fc16976ee5a5c"
+      "boyut": 9410,
+      "ozet": "a9e21e853aa6868502bcb6c8c4e2bc15594ac0844ce222f9f6b157e8237b8f3d"
+    },
+    {
+      "ad": "sayac.cjs",
+      "boyut": 4631,
+      "ozet": "9b21ef0fc9beda360f819637539f8c63976356cb089e837f8803b2729c26539f"
+    },
+    {
+      "ad": "paylas.cjs",
+      "boyut": 6828,
+      "ozet": "09fe002ce6edf09ac521be84f7492edcc86fb9549fbad6b7b26adc8e4c89f31b"
     },
     {
       "ad": "sanal.cjs",
@@ -46,8 +56,8 @@
     },
     {
       "ad": "lisans-kipi.cjs",
-      "boyut": 22718,
-      "ozet": "2ea6140a6acce8e03156737c0945a217c3c4e7cf2af853e313e4f657dcb30928"
+      "boyut": 19455,
+      "ozet": "4f916535b5b6eb49f853d5a6be1aa4f69b282c9e70b9f6caf9496bc50a8079c7"
     },
     {
       "ad": "guncelle.cjs",
@@ -85,5 +95,5 @@
       "ozet": "87d5f039d6b672916047ed26b1986addaef4df5123061d927a1d58e1984d5e31"
     }
   ],
-  "imza": "KrC+ZLOqE2hh/GrWeC7LtscswmYZ7K5BYEkYQrnfWks26Ftrn5frzvFKAnM0vnTNC0n7OWp9oRUF8hP9bBZtCA=="
+  "imza": "XIfYYLU9/jAPQ4h3HkM9BCATNhIyw6ye47cibD7dI5Rl8kHPnXff4upeq1P7Shgub8kiS5KqkCRnS59BKvIvCQ=="
 }
