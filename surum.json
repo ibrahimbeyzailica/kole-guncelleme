@@ -1,18 +1,18 @@
 {
   "v": 1,
-  "surum": 1796585894,
-  "tarih": "2026-12-06",
-  "not": "Küçük iyileştirmeler.",
+  "surum": 1796651903,
+  "tarih": "2026-12-07",
+  "not": "Kole iyileştirmeleri.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 906713,
-      "ozet": "cc93c6620b3e0d3b32ba284493e71b71a5d4b6cf6bfeb68e0c21deebfafba174"
+      "boyut": 908158,
+      "ozet": "5ad90a4783479972333067607e3d0ea483de85cce1ba5a58f61d9c6dac02f5d9"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "e5f870a1116bd4bcbeb0923628c61b651f5ff6b3046d9f217abf2090f7944f6e"
+      "ozet": "771315a1d14dcb30d1bd4ae837433472dd4fceb2f2a4a285eb6777b0d27bb5d3"
     },
     {
       "ad": "main.cjs",
@@ -85,5 +85,5 @@
       "ozet": "87d5f039d6b672916047ed26b1986addaef4df5123061d927a1d58e1984d5e31"
     }
   ],
-  "imza": "/wGK8ye89uAan5AGxfJBe8FVl2PyIaSeWUNQyRBHfETQmTcPCf74CQ39tntVNP8MWUfKy3PmrOS8gJjbjl57Bw=="
+  "imza": "KrC+ZLOqE2hh/GrWeC7LtscswmYZ7K5BYEkYQrnfWks26Ftrn5frzvFKAnM0vnTNC0n7OWp9oRUF8hP9bBZtCA=="
 }
