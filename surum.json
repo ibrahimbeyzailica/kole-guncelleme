@@ -1,43 +1,43 @@
 {
   "v": 1,
-  "surum": 1796658746,
-  "tarih": "2026-12-07",
-  "not": "Küçük iyileştirmeler yapıldı.",
+  "surum": 1796684237,
+  "tarih": "2026-12-08",
+  "not": "Küçük iyileştirmeler.",
   "dosyalar": [
     {
       "ad": "app.bin",
-      "boyut": 910320,
-      "ozet": "7fa14a5314281800b3a6b32cf569164ba2ad771dca711d0ae22183e912a62e98"
+      "boyut": 922809,
+      "ozet": "9576282cec1eb32412ba7afcc5a8307134b4a0cbece64db221b3e9956b9a92a7"
     },
     {
       "ad": "sorun-ayar.bin",
       "boyut": 418,
-      "ozet": "40f59aeea459d7df7e30f8a52057f17b3bfa867dd870723b14824242cd86feab"
+      "ozet": "75c78b3d8692739a53d87262b8c0078b7eb71679c34bab86d2e7ffad36a24bab"
     },
     {
       "ad": "main.cjs",
-      "boyut": 25916,
-      "ozet": "37c00cef6fd83341d853907d65206397eaeed27870432b65bc3016e768c86af8"
+      "boyut": 26526,
+      "ozet": "eac039eb07255d44143842536034d9e6d245ca6a5842b43eaf364bb56cafe331"
     },
     {
       "ad": "preload.cjs",
-      "boyut": 5474,
-      "ozet": "d0172cd1955e46e7a527c5bc54b12ca0e0da86ae0576b9b2ffb774cb18c4f648"
+      "boyut": 5584,
+      "ozet": "e744d76ffc3bb39c50039e0d088643830d9eec63eea0c2c2f7025b42c321bf5a"
     },
     {
       "ad": "gunluk.cjs",
-      "boyut": 9410,
-      "ozet": "a9e21e853aa6868502bcb6c8c4e2bc15594ac0844ce222f9f6b157e8237b8f3d"
+      "boyut": 9624,
+      "ozet": "65a0efe21e26b3aed8a88c35fb0e773277965fce73a8d38ec1b9844149a8d480"
     },
     {
       "ad": "sayac.cjs",
-      "boyut": 4631,
-      "ozet": "9b21ef0fc9beda360f819637539f8c63976356cb089e837f8803b2729c26539f"
+      "boyut": 4761,
+      "ozet": "1f257d8f73bc957815322224c2686b0957258206eb21d33c61c9bc8a024e96d9"
     },
     {
       "ad": "paylas.cjs",
-      "boyut": 6828,
-      "ozet": "09fe002ce6edf09ac521be84f7492edcc86fb9549fbad6b7b26adc8e4c89f31b"
+      "boyut": 6973,
+      "ozet": "bb8954245587b6846acd06603c16fa7dc71850c7313c3d3a8f35931f15c4fb06"
     },
     {
       "ad": "sanal.cjs",
@@ -56,8 +56,8 @@
     },
     {
       "ad": "lisans-kipi.cjs",
-      "boyut": 19455,
-      "ozet": "4f916535b5b6eb49f853d5a6be1aa4f69b282c9e70b9f6caf9496bc50a8079c7"
+      "boyut": 19902,
+      "ozet": "fc079af09a03ddd78aa7f935f2346e242af22ab3e1c9694cdc1ad04f09877553"
     },
     {
       "ad": "guncelle.cjs",
@@ -95,5 +95,5 @@
       "ozet": "87d5f039d6b672916047ed26b1986addaef4df5123061d927a1d58e1984d5e31"
     }
   ],
-  "imza": "XIfYYLU9/jAPQ4h3HkM9BCATNhIyw6ye47cibD7dI5Rl8kHPnXff4upeq1P7Shgub8kiS5KqkCRnS59BKvIvCQ=="
+  "imza": "lpT7u4dn+8Q0E13LNF7BGAH6PhFk26LemBQQOWuumb6OiGYl9cv3oiZVum8mfnEvrkX/ZcCfan2Jqk2Q6rtoCw=="
 }
