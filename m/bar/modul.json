@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "kimlik": "bar",
+  "bolum": "bar",
+  "surum": 1797267494,
+  "tarih": "2026-12-14",
+  "not": "Bar Studio",
+  "parcalar": [
+    {
+      "ad": "parca-8dfd0eb78e2481d4.bin",
+      "boyut": 50390476,
+      "ozet": "8dfd0eb78e2481d449721bfdbc8f25427133f2afa4568bb9e5993fbc311bfd6b"
+    },
+    {
+      "ad": "parca-8cdfcb56a21d6f63.bin",
+      "boyut": 50152469,
+      "ozet": "8cdfcb56a21d6f63eba39190fe3fcfa778314c8dd0c420ccb954b7a2a23ed643"
+    },
+    {
+      "ad": "parca-1a89e41da926a1fd.bin",
+      "boyut": 49307993,
+      "ozet": "1a89e41da926a1fd32635a608f05cafd09b789abf8ec31f2b5a164bb6e6054e7"
+    },
+    {
+      "ad": "parca-db8f17c697d22b03.bin",
+      "boyut": 50306170,
+      "ozet": "db8f17c697d22b03a53ef11c7608baf956e8ec976c45528641123f429c149dff"
+    },
+    {
+      "ad": "parca-95d6444f900ce3c0.bin",
+      "boyut": 43812556,
+      "ozet": "95d6444f900ce3c072cd5231f43f176c388e20f4b94bab362d3f40351f12584e"
+    }
+  ],
+  "imza": "2YzZyaI9odAfjVfZT0qBNBqLczKvz7tN78O/YNLRX6SSdKQsLQTFgOvx8K+xHycm2TLjcllg25//nmNH8J1ABg=="
+}
