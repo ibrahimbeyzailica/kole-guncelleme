@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797318886,
+  "surum": 1797342744,
   "tarih": "2026-12-15",
-  "not": "Form Studio paketi.",
+  "not": "Hattı çiz: hat artık çizdiğiniz yerden geçer, eski kenara geri yapışmaz. Uygulanamayan çizginin nedeni ekranda yazar.",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-6e2a437740b60e27.bin",
-      "boyut": 6243352,
-      "ozet": "6e2a437740b60e27b3f2b7182d673781220a558a528efc7660411bfe797f69c4"
+      "ad": "parca-af5f2458530481fc.bin",
+      "boyut": 6253708,
+      "ozet": "af5f2458530481fc37993e2ca0f4b52b91a42c550e8a7ba4f0a7ba18be875fd4"
     }
   ],
-  "imza": "XEs5xpL+QAcufjUzNxoyG/h4pxCp+EAG9O9tHdcZ96dc+U+AkAmj0QAsb2BpX6VL1aYDn+RDl5lBPWL5gFbqDA=="
+  "imza": "mc9OXBDOhInO/jOov5MDugok3z5KswmTffx2y11TLyOmgEI/r3tI+dqA7lkovo4+ghBqvD07uU3p1PIl7ETVAQ=="
 }
