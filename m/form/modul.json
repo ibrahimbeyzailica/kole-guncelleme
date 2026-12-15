@@ -1,0 +1,692 @@
+{
+  "v": 2,
+  "kimlik": "form",
+  "bolum": "form",
+  "surum": 1797318886,
+  "tarih": "2026-12-15",
+  "not": "Form Studio paketi.",
+  "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
+  "parcalar": [
+    {
+      "ad": "parca-c17287a14463e50c.bin",
+      "boyut": 50331704,
+      "ozet": "c17287a14463e50cd6109d7ef15985f4aee5aa018d803aa304b59c10482c3dbc"
+    },
+    {
+      "ad": "parca-77672e2f82a29320.bin",
+      "boyut": 50331704,
+      "ozet": "77672e2f82a2932067e99af8685762f04dc8f07108c6e58c41270fde41feb40c"
+    },
+    {
+      "ad": "parca-a8707e1fd8d1aa96.bin",
+      "boyut": 50331704,
+      "ozet": "a8707e1fd8d1aa96a2c376b1a95b820a13193bdd1249aa405b05347f091a79e0"
+    },
+    {
+      "ad": "parca-3219c00482ad63bc.bin",
+      "boyut": 50331704,
+      "ozet": "3219c00482ad63bc3f5dbb1b8372e702d4bd3d084fd3f5a619e4b686ce8cbea0"
+    },
+    {
+      "ad": "parca-08f0280345fd09b8.bin",
+      "boyut": 26496693,
+      "ozet": "08f0280345fd09b8d89a118058e288f232727e6f9bdafb55c235715dc3815787"
+    },
+    {
+      "ad": "parca-e9bda133a388b9c3.bin",
+      "boyut": 50331806,
+      "ozet": "e9bda133a388b9c301ff2b666b755de8badc636f5138e36e479a13a5fe5d47fd"
+    },
+    {
+      "ad": "parca-cbc9a795896b8d93.bin",
+      "boyut": 50331806,
+      "ozet": "cbc9a795896b8d933d1456d7cbdf76ee3f425f34ff01e35f6c7941adce4fa83f"
+    },
+    {
+      "ad": "parca-d356ecc5f37ca022.bin",
+      "boyut": 50331806,
+      "ozet": "d356ecc5f37ca022ee649c34407cf146527fe79976f1826bc9708f62534def6e"
+    },
+    {
+      "ad": "parca-ae62c58ba60520df.bin",
+      "boyut": 50331806,
+      "ozet": "ae62c58ba60520df604d2272b24e7e2a25574cd11f77cc3a80615ef1c64a35be"
+    },
+    {
+      "ad": "parca-961a9c24922ab08b.bin",
+      "boyut": 50331806,
+      "ozet": "961a9c24922ab08b0a0c0cf33d4c5fe52abbb5e4e52a3212351b107454f46259"
+    },
+    {
+      "ad": "parca-7c77de00d6c54ebe.bin",
+      "boyut": 50331806,
+      "ozet": "7c77de00d6c54ebe89978adaa75b7c7cf58f3f5de8deb16171d9de167053bd6d"
+    },
+    {
+      "ad": "parca-c2682231c3a3ee52.bin",
+      "boyut": 50331806,
+      "ozet": "c2682231c3a3ee52b653a3eaa1753c28009ae96acf7a97877300bb11826147a3"
+    },
+    {
+      "ad": "parca-c85a59bbdd0eee6e.bin",
+      "boyut": 50331806,
+      "ozet": "c85a59bbdd0eee6ed30a5a6c3798b391906dad60ae589a19c379d31838cf252c"
+    },
+    {
+      "ad": "parca-4cbff2dc3d02d23f.bin",
+      "boyut": 50331806,
+      "ozet": "4cbff2dc3d02d23f4d03d2ecfc077f73e034c0982b75834e5d5e04c22d5ef545"
+    },
+    {
+      "ad": "parca-b370b5fa84817204.bin",
+      "boyut": 50331806,
+      "ozet": "b370b5fa84817204127794c8dd7cb930cbe07c224da51b1023b9a80901ab974f"
+    },
+    {
+      "ad": "parca-915d80218d5af496.bin",
+      "boyut": 50331806,
+      "ozet": "915d80218d5af4966583e6cb48c1f47972ef41e5d83c81e190e2b0545797d95d"
+    },
+    {
+      "ad": "parca-356e3fe15c8d9414.bin",
+      "boyut": 50331806,
+      "ozet": "356e3fe15c8d9414cbb0fe5cd7e3122291c52ba38d47d5b4ad7fc4a3f582c787"
+    },
+    {
+      "ad": "parca-46220bbfee465e2c.bin",
+      "boyut": 50331806,
+      "ozet": "46220bbfee465e2c8b28ff6e376c82a510c0f742957a5b4b66a666f0d3f2b9ff"
+    },
+    {
+      "ad": "parca-caad538d0a9ff486.bin",
+      "boyut": 50331806,
+      "ozet": "caad538d0a9ff486be543df64a027080f545d0314347102b4fe0026a4ea68291"
+    },
+    {
+      "ad": "parca-c4450ade700f8743.bin",
+      "boyut": 50331806,
+      "ozet": "c4450ade700f8743bc693f63241c690a24b3af0bc56a2b31916af2e72c6fae32"
+    },
+    {
+      "ad": "parca-658bb9837a086168.bin",
+      "boyut": 50331806,
+      "ozet": "658bb9837a086168dd919a1efc8c34c68599631374e0f8f1d5b11d8dfa676412"
+    },
+    {
+      "ad": "parca-48acfd45f5c571a1.bin",
+      "boyut": 50331806,
+      "ozet": "48acfd45f5c571a12e6c205af6960efdda99925f1f9697f47d780e880b22bbfa"
+    },
+    {
+      "ad": "parca-f3eb4710d1d11cb9.bin",
+      "boyut": 50266357,
+      "ozet": "f3eb4710d1d11cb9dea0e1e7b9dec431547a5a66d62b98f53477a7ee1c15f957"
+    },
+    {
+      "ad": "parca-3b84c5bc67d56f51.bin",
+      "boyut": 29197158,
+      "ozet": "3b84c5bc67d56f51d38e1b7881ec0a633013e802ba28803a43898610e1acef20"
+    },
+    {
+      "ad": "parca-0262dd235cbbc4ba.bin",
+      "boyut": 50331723,
+      "ozet": "0262dd235cbbc4ba88c15855feb933d3cf3382ec4e5ad2926f662cd776a02e85"
+    },
+    {
+      "ad": "parca-b5692fe3bffada28.bin",
+      "boyut": 40228998,
+      "ozet": "b5692fe3bffada28e9712ef408c9624cc2cc7a0b82af58ea95b79960cd88e2af"
+    },
+    {
+      "ad": "parca-ff0b4bbefe391273.bin",
+      "boyut": 49905337,
+      "ozet": "ff0b4bbefe3912735de85ed85b38ed2a9fd38303fe6430ed520bbdc8b58d2c11"
+    },
+    {
+      "ad": "parca-b4b30108ed129fe9.bin",
+      "boyut": 50450601,
+      "ozet": "b4b30108ed129fe970b02203a1113b74217e5e6804117e4e28dab7acff74da59"
+    },
+    {
+      "ad": "parca-0b5fb63a08603693.bin",
+      "boyut": 50328666,
+      "ozet": "0b5fb63a086036935b0be0623148bbec75f9ab2c7190660f7c8e55399e8e2d8f"
+    },
+    {
+      "ad": "parca-9b70e8370f25edd6.bin",
+      "boyut": 49094333,
+      "ozet": "9b70e8370f25edd6645d637872a120e931822cb2273533bd6e93b809468e22d6"
+    },
+    {
+      "ad": "parca-8813e4262e64e6bf.bin",
+      "boyut": 48298921,
+      "ozet": "8813e4262e64e6bfadcff84a85fb6d48e759834dfa3889aaaf1e3fc3e3386c9b"
+    },
+    {
+      "ad": "parca-638d9560445b424d.bin",
+      "boyut": 50473915,
+      "ozet": "638d9560445b424da67c281ded08ec32499dc2a0e4d79ae2ac9ccc9d00536df9"
+    },
+    {
+      "ad": "parca-bfef2c1500d97dbe.bin",
+      "boyut": 8226599,
+      "ozet": "bfef2c1500d97dbeb5beda982d14d1e5eb722a53749b0370fee747b948ad12bd"
+    },
+    {
+      "ad": "parca-2a8588ed93128a2d.bin",
+      "boyut": 50331737,
+      "ozet": "2a8588ed93128a2d40c27975c6a999b823dc70bf5e66fa9a974c8265f3528664"
+    },
+    {
+      "ad": "parca-df4ff7406e106869.bin",
+      "boyut": 50331737,
+      "ozet": "df4ff7406e106869d148b663f364e44bdac692a0a3f96eb130a25fd4cfe40c32"
+    },
+    {
+      "ad": "parca-9cdcb3d9898e7f31.bin",
+      "boyut": 13053017,
+      "ozet": "9cdcb3d9898e7f3147662a4c97b965c7e013185ea3d0bdffd0c61d71d23a7dda"
+    },
+    {
+      "ad": "parca-f96ed4d8928c17e7.bin",
+      "boyut": 50331739,
+      "ozet": "f96ed4d8928c17e7d59d15a05719616a749802557f154921ab789113b52adc24"
+    },
+    {
+      "ad": "parca-44e5ec9c84715c43.bin",
+      "boyut": 50331739,
+      "ozet": "44e5ec9c84715c43ee5262ea66e4457ce4859bf52e2b9b6d91baffa3c0787cf8"
+    },
+    {
+      "ad": "parca-663e8de5faa1ab95.bin",
+      "boyut": 50331739,
+      "ozet": "663e8de5faa1ab95ffe1b20abee41b385f58c0a701a70d7562310433bcded585"
+    },
+    {
+      "ad": "parca-348706b6f5f92637.bin",
+      "boyut": 50331739,
+      "ozet": "348706b6f5f9263734896e7add8ad0a3aaf6be7a6209947e7baf93c79c0e1712"
+    },
+    {
+      "ad": "parca-2f568e234de7dc4f.bin",
+      "boyut": 50331739,
+      "ozet": "2f568e234de7dc4ff6613b4536af5a916d374e48e4520f110b61483c03de83cf"
+    },
+    {
+      "ad": "parca-3d8fa79dfe8a2013.bin",
+      "boyut": 50331739,
+      "ozet": "3d8fa79dfe8a20139d3600a2f5a8ab57ffcaf32d28c39873e9a8e3007e894684"
+    },
+    {
+      "ad": "parca-2a8ba2b1ecdd2d4a.bin",
+      "boyut": 50331739,
+      "ozet": "2a8ba2b1ecdd2d4a9ec73216884e6ffb6b70001487bed937126a95914d9a6a77"
+    },
+    {
+      "ad": "parca-0dfab17bf50023cf.bin",
+      "boyut": 50331739,
+      "ozet": "0dfab17bf50023cf7ed432ff09227093e79d9ff4833c3d0947f264b5bddf9383"
+    },
+    {
+      "ad": "parca-082bccd486a71cbf.bin",
+      "boyut": 50331739,
+      "ozet": "082bccd486a71cbf289aeb39efc47e027ccdc661811dbe1b936e557d04b7644f"
+    },
+    {
+      "ad": "parca-30cebc2ecaf0390d.bin",
+      "boyut": 50331739,
+      "ozet": "30cebc2ecaf0390d8265b6648bb4fc027fa5d7275bd4b62882170a865966b45a"
+    },
+    {
+      "ad": "parca-37c2bacb7a140411.bin",
+      "boyut": 50331739,
+      "ozet": "37c2bacb7a140411bc05ccc22a97d1e8951560bf4084b417180892e93f042b08"
+    },
+    {
+      "ad": "parca-410e7449ac916dfe.bin",
+      "boyut": 50331739,
+      "ozet": "410e7449ac916dfe7888705db416e87770deb33968923130b24f7c88d2f43609"
+    },
+    {
+      "ad": "parca-b328e088172286ff.bin",
+      "boyut": 50331739,
+      "ozet": "b328e088172286ff4c61127a9ce469157866deafac2c661f40260dbf91807816"
+    },
+    {
+      "ad": "parca-b52542e0ac6e36e7.bin",
+      "boyut": 21194607,
+      "ozet": "b52542e0ac6e36e772c57a719368eefc496ade9fbfe251b0b92410cc4753fe8b"
+    },
+    {
+      "ad": "parca-33db305ec3c962e3.bin",
+      "boyut": 50331739,
+      "ozet": "33db305ec3c962e381079f0a5bcaa56bb92911e7a6caa77cd2c7d4a418ae8e64"
+    },
+    {
+      "ad": "parca-4e5576978547743d.bin",
+      "boyut": 50331739,
+      "ozet": "4e5576978547743df11ff8bebcfa0b3a9e3a668f694cf0656b97adf4608ffe13"
+    },
+    {
+      "ad": "parca-a846ba82bf3f60c9.bin",
+      "boyut": 50331739,
+      "ozet": "a846ba82bf3f60c9cc76d4b3e1bd623b5ba6df4e700b4846cd6af97d846a1757"
+    },
+    {
+      "ad": "parca-3b5bd535dec397d7.bin",
+      "boyut": 50331739,
+      "ozet": "3b5bd535dec397d7cab76da59c8ee6285658a318a6d5ecdd0b33ac1879a4a4b9"
+    },
+    {
+      "ad": "parca-b42b35c294467675.bin",
+      "boyut": 50331739,
+      "ozet": "b42b35c294467675b481a4e3ba5bfa27a34008503faf15bc32301c7af1eda595"
+    },
+    {
+      "ad": "parca-dfbc6f8b3d407fc2.bin",
+      "boyut": 20343185,
+      "ozet": "dfbc6f8b3d407fc2d1595a11b352acea35dc24a6b6f6a6bd1d0e19f280648087"
+    },
+    {
+      "ad": "parca-e7e1542bda2dd806.bin",
+      "boyut": 50331755,
+      "ozet": "e7e1542bda2dd806b2b7d1641f7deebb91de8ebb82a3352a6b19d59ccb8b09b9"
+    },
+    {
+      "ad": "parca-5e0740ec27803871.bin",
+      "boyut": 50331755,
+      "ozet": "5e0740ec278038719d70bee9cbce2a6916ceac26f7e7cc1440fdb52845d3018d"
+    },
+    {
+      "ad": "parca-987a3692ea1945b7.bin",
+      "boyut": 50331755,
+      "ozet": "987a3692ea1945b7bc92e5905fbf935c26519dfe7e789ccf1275bfaec4e0bb3a"
+    },
+    {
+      "ad": "parca-aa3185aeefdfe016.bin",
+      "boyut": 50331755,
+      "ozet": "aa3185aeefdfe016165e697c66c0477c19957e5d8763e84296599aa99d157026"
+    },
+    {
+      "ad": "parca-44a04894bd2dae06.bin",
+      "boyut": 50331755,
+      "ozet": "44a04894bd2dae06cd4164ddef18104e3d1b6265b42be44e5946583a75092d27"
+    },
+    {
+      "ad": "parca-130f735c034d4d0a.bin",
+      "boyut": 50331755,
+      "ozet": "130f735c034d4d0aa65adf897d0bf13355228b11315b0e0cafcad8939b507d89"
+    },
+    {
+      "ad": "parca-cbd36bd602ebf81a.bin",
+      "boyut": 50331755,
+      "ozet": "cbd36bd602ebf81aabe0b23b7b296c75750059748f686e3a97807ceba04a4d72"
+    },
+    {
+      "ad": "parca-a1e44dd16c44a957.bin",
+      "boyut": 50331755,
+      "ozet": "a1e44dd16c44a9575332abeab545820678f7467d0d67bd8ac0ab562cdefc6ad3"
+    },
+    {
+      "ad": "parca-c90569828e88866e.bin",
+      "boyut": 50331755,
+      "ozet": "c90569828e88866ef434e4a46430acb8ad17f1f2dfc32598b5564b0ae31d29c5"
+    },
+    {
+      "ad": "parca-6e658c5151c20098.bin",
+      "boyut": 28030683,
+      "ozet": "6e658c5151c20098e48498db5368836999c673404f116b82f542a5cca7d1cbc8"
+    },
+    {
+      "ad": "parca-0e5c0782c7e32217.bin",
+      "boyut": 30252450,
+      "ozet": "0e5c0782c7e32217bed46ebc8471d5a4bf6d55c0e0c70eea67ed125f3b3f67f1"
+    },
+    {
+      "ad": "parca-a3838f2ed4c40d80.bin",
+      "boyut": 50331745,
+      "ozet": "a3838f2ed4c40d80c1aef7055c58bb34a802c77d524ac27c7be04f7609cf3bd6"
+    },
+    {
+      "ad": "parca-04ad9329b9d5f6c3.bin",
+      "boyut": 8543440,
+      "ozet": "04ad9329b9d5f6c33ef8656bff6427749c5ad5f76613f97131f75dc084d43405"
+    },
+    {
+      "ad": "parca-6f8614c0e89ab3ca.bin",
+      "boyut": 50331739,
+      "ozet": "6f8614c0e89ab3cae63949d10ce62824642b8c3131efd2a9332ec58cfa12e35c"
+    },
+    {
+      "ad": "parca-1556bd0da75e4fd2.bin",
+      "boyut": 50331739,
+      "ozet": "1556bd0da75e4fd215f123d22d12854d4031f207290f5845eb6b1907a4c4202e"
+    },
+    {
+      "ad": "parca-17e742d452f4cfe5.bin",
+      "boyut": 4941002,
+      "ozet": "17e742d452f4cfe5a1b0a357a66fd8bec8e54ab1451f0b483e0bc8faf9f24fbe"
+    },
+    {
+      "ad": "parca-7db497a0c84857a3.bin",
+      "boyut": 50331736,
+      "ozet": "7db497a0c84857a308f88379700f3a047b168afdbad37ef87d80d05258318cc4"
+    },
+    {
+      "ad": "parca-88dc356374bb4fe4.bin",
+      "boyut": 50331736,
+      "ozet": "88dc356374bb4fe4a1628ea91e483f9819fcdfe315440a8be3fb2929b61886e7"
+    },
+    {
+      "ad": "parca-4ea6fcc88ea7e233.bin",
+      "boyut": 50331736,
+      "ozet": "4ea6fcc88ea7e2334b0ebd4858d894cf4d1729770cdeeab59e3a5f7f5a4b187e"
+    },
+    {
+      "ad": "parca-f89362579641396b.bin",
+      "boyut": 50331736,
+      "ozet": "f89362579641396bb9c49f1eb031927119358ec6bf472a74fb759cd0315658a2"
+    },
+    {
+      "ad": "parca-887b0cf289de4a32.bin",
+      "boyut": 50331736,
+      "ozet": "887b0cf289de4a32dd93835f677329b67b4f067e861479fddb093d81fea0b1ad"
+    },
+    {
+      "ad": "parca-5158b8bc29f3d87d.bin",
+      "boyut": 29110612,
+      "ozet": "5158b8bc29f3d87db48641170d9fe06be9664a79d3ff46c24e4d3a172c526a30"
+    },
+    {
+      "ad": "parca-82a70f0e87829847.bin",
+      "boyut": 50331737,
+      "ozet": "82a70f0e87829847e780afc436ac6eec68bba719df2908f2acb2a5c10646a45e"
+    },
+    {
+      "ad": "parca-ef347cb032be0c52.bin",
+      "boyut": 21624409,
+      "ozet": "ef347cb032be0c527ce6b2cf2b6140b1ccb627e9189656e936baf9d754376951"
+    },
+    {
+      "ad": "parca-89c4bf44abc0a79e.bin",
+      "boyut": 50331739,
+      "ozet": "89c4bf44abc0a79ee590c562f8ae3a647900a0ba43303700ddcbb68d727da3f1"
+    },
+    {
+      "ad": "parca-456480ba421fa7c5.bin",
+      "boyut": 50331739,
+      "ozet": "456480ba421fa7c584b861b5ba08477d179e3c3bcd362e37c1892c3b9b68aa6d"
+    },
+    {
+      "ad": "parca-c98f12fb1f91b126.bin",
+      "boyut": 50331739,
+      "ozet": "c98f12fb1f91b126a11e00f1012a8444c75336a455ae855b1929de09c7ec43ae"
+    },
+    {
+      "ad": "parca-4ff50fc165260211.bin",
+      "boyut": 50331739,
+      "ozet": "4ff50fc16526021137af799d9f6d653bef7606d56ee54a8e99ca3cbe01b75d3f"
+    },
+    {
+      "ad": "parca-43c942ac673f0a61.bin",
+      "boyut": 24356955,
+      "ozet": "43c942ac673f0a613a3d5978a3a056a705b96502eea7f7c40620207e1912ea19"
+    },
+    {
+      "ad": "parca-dc7a941cb28a515c.bin",
+      "boyut": 50331741,
+      "ozet": "dc7a941cb28a515ce1af16a83dd859b98704c36bb881601aeafd458098430bb3"
+    },
+    {
+      "ad": "parca-a86c67480aa28129.bin",
+      "boyut": 50331741,
+      "ozet": "a86c67480aa2812961009a33d5aee899b60dd83ef2692a268b9e3479d65bf549"
+    },
+    {
+      "ad": "parca-793354e27abdb8d1.bin",
+      "boyut": 50331741,
+      "ozet": "793354e27abdb8d15aef7bff706c23c2643bb4d9115e752d66a63b8aada720dd"
+    },
+    {
+      "ad": "parca-1cfd58cc13c49d65.bin",
+      "boyut": 6076508,
+      "ozet": "1cfd58cc13c49d65b3d82788ff5971fd6e6f1cb5a76e46ed1e030fbee419187d"
+    },
+    {
+      "ad": "parca-f43c0a8511bb34a9.bin",
+      "boyut": 50331739,
+      "ozet": "f43c0a8511bb34a90020fcadc9725f78a8800105dcdd55cfd512625c297ac829"
+    },
+    {
+      "ad": "parca-a1815c6a9c38a7f8.bin",
+      "boyut": 50331739,
+      "ozet": "a1815c6a9c38a7f86001ebdbc2110cf9880d946ba2a25b22f2f1cf6615cf16c4"
+    },
+    {
+      "ad": "parca-f5628a6206a431ba.bin",
+      "boyut": 50331739,
+      "ozet": "f5628a6206a431baad181589b841cb69c7b0dc11b96f1b6f7d8af56cf6b6a5f3"
+    },
+    {
+      "ad": "parca-1636218996427377.bin",
+      "boyut": 50331739,
+      "ozet": "1636218996427377f3e340cdce4a41722c2e698dc16911e7beeb430055444304"
+    },
+    {
+      "ad": "parca-33f9bad0ea2c1559.bin",
+      "boyut": 50331739,
+      "ozet": "33f9bad0ea2c1559fa23a2e18a3392885b96976fcb9e6fff80b4b61a08cc5ce3"
+    },
+    {
+      "ad": "parca-cc90fd12f4da2416.bin",
+      "boyut": 50331739,
+      "ozet": "cc90fd12f4da2416d8fecc1f25b12a4d58efdbb715fe7776d9123877e2cd5e71"
+    },
+    {
+      "ad": "parca-5d4000291ca939cf.bin",
+      "boyut": 50331739,
+      "ozet": "5d4000291ca939cf8ce2d91d5d9a1f80ad4f28dd0a9a4e4987278e70db0006e9"
+    },
+    {
+      "ad": "parca-3a3d80efa3df3b7e.bin",
+      "boyut": 28881020,
+      "ozet": "3a3d80efa3df3b7e88adf1123a0c844b403f538b4e85253a59068dfcfec88e61"
+    },
+    {
+      "ad": "parca-f1367a23310f446c.bin",
+      "boyut": 50331741,
+      "ozet": "f1367a23310f446c936a26367f0187c640468c8400dc82b3e07cec893ee500a7"
+    },
+    {
+      "ad": "parca-77d9dc944dc08714.bin",
+      "boyut": 49218887,
+      "ozet": "77d9dc944dc087149205e31fbc08ba5ec15726214a78b243306ca75c980a4d31"
+    },
+    {
+      "ad": "parca-c075570e69d97c5a.bin",
+      "boyut": 6356571,
+      "ozet": "c075570e69d97c5a0dc91790e651a74593c7b087a00808c886641c1480ca4403"
+    },
+    {
+      "ad": "parca-763f2c1b5d2801ce.bin",
+      "boyut": 50331743,
+      "ozet": "763f2c1b5d2801ce685090a1caf400d5ae182093e81ab98ae2f47fa29740eb0f"
+    },
+    {
+      "ad": "parca-e2d73feea59e2859.bin",
+      "boyut": 36462687,
+      "ozet": "e2d73feea59e285963f607a2a0aa0563a791b17f91dad3b5a2699b8481f9d712"
+    },
+    {
+      "ad": "parca-28962acc11ba1528.bin",
+      "boyut": 50331739,
+      "ozet": "28962acc11ba1528d8d3ec9028cedce5983c41f51c37abd9a540a83c0e2c3edb"
+    },
+    {
+      "ad": "parca-75f278b04faef4a1.bin",
+      "boyut": 36421872,
+      "ozet": "75f278b04faef4a18134b990678426bdea00fc3eb957aa7cfdce1b8488071976"
+    },
+    {
+      "ad": "parca-6c8897e03a13f283.bin",
+      "boyut": 50331735,
+      "ozet": "6c8897e03a13f283615f9a5dc2d906e145a2498b4fe35995852cbba06f38842c"
+    },
+    {
+      "ad": "parca-a74942e3eb45f5b8.bin",
+      "boyut": 50331735,
+      "ozet": "a74942e3eb45f5b88c291a912e4f0e312794d4863654feef841551cab85eb647"
+    },
+    {
+      "ad": "parca-af89e5e322d4254c.bin",
+      "boyut": 50331735,
+      "ozet": "af89e5e322d4254c6698bf7842fac26b64ce5290dfa3c9ff0b061dfd640ba9a9"
+    },
+    {
+      "ad": "parca-bce93a12ead6f19a.bin",
+      "boyut": 50331735,
+      "ozet": "bce93a12ead6f19a4061a71bd400f7beea4c3ee91876a03f40bf14dcd40ecea7"
+    },
+    {
+      "ad": "parca-cbeaec68ff86b618.bin",
+      "boyut": 50331735,
+      "ozet": "cbeaec68ff86b618db950e3629be0ce3b67185715c8170561845dec1c30c5397"
+    },
+    {
+      "ad": "parca-d9aec7e91dc0c830.bin",
+      "boyut": 14307927,
+      "ozet": "d9aec7e91dc0c830dab7544ed7ac35711e65615f9327c82f8b794192e6406009"
+    },
+    {
+      "ad": "parca-015eeca86e5d9399.bin",
+      "boyut": 50331736,
+      "ozet": "015eeca86e5d939951e966d5c6b9787e8511ca45fac8fa5962f15a747b6564e4"
+    },
+    {
+      "ad": "parca-3de93ace7ec2ed77.bin",
+      "boyut": 50331736,
+      "ozet": "3de93ace7ec2ed7720e7060d60e63713d77bd654f12005a77aaa41eaf099fd53"
+    },
+    {
+      "ad": "parca-a09e7b169bcd8589.bin",
+      "boyut": 50331736,
+      "ozet": "a09e7b169bcd8589f24ce4a15fcf8cc1354b0c4c04d28983d27c5d42d259d36d"
+    },
+    {
+      "ad": "parca-2883d73de6a4cdac.bin",
+      "boyut": 50331736,
+      "ozet": "2883d73de6a4cdac9db82779c44ba8b50c0059c6e5c88f94876c1a9a78200210"
+    },
+    {
+      "ad": "parca-c525e329854855c5.bin",
+      "boyut": 50331736,
+      "ozet": "c525e329854855c56368de261a2dd2fd1b2080791902cb43128502bc9152a53d"
+    },
+    {
+      "ad": "parca-1bd4ddcf1457ae56.bin",
+      "boyut": 50331736,
+      "ozet": "1bd4ddcf1457ae563faf1ed575eab7146cb31149785620125ef355f6438ad9c8"
+    },
+    {
+      "ad": "parca-cec0d1c671710823.bin",
+      "boyut": 50331736,
+      "ozet": "cec0d1c6717108235588970a9dd54dfed64f34074cb27a412db04c99de5930b8"
+    },
+    {
+      "ad": "parca-16ae329c8e677e96.bin",
+      "boyut": 50331736,
+      "ozet": "16ae329c8e677e96a7e2c2c0efe49e3ec420a4cbf57892b66be5f658c559b2db"
+    },
+    {
+      "ad": "parca-698e893bde9731a0.bin",
+      "boyut": 50331736,
+      "ozet": "698e893bde9731a071c7f646943efb0a4e1180525e2895fbab2baf8be9e0a4ef"
+    },
+    {
+      "ad": "parca-18d285680d6a4f21.bin",
+      "boyut": 50331736,
+      "ozet": "18d285680d6a4f212bb74b2b938c426e2919835f7b6df76a043b607a0aef0ce8"
+    },
+    {
+      "ad": "parca-cf879d87d77423d9.bin",
+      "boyut": 50331736,
+      "ozet": "cf879d87d77423d9078477a15265c6af466134fdd0c9b426797ddf33104ddd39"
+    },
+    {
+      "ad": "parca-82157e9073738389.bin",
+      "boyut": 50331736,
+      "ozet": "82157e907373838968e2b764a5c040dab4f7436c0e9341b69f528f071f1d4a0a"
+    },
+    {
+      "ad": "parca-8dd4c91ba7f02cec.bin",
+      "boyut": 50331736,
+      "ozet": "8dd4c91ba7f02cec9ba4d90041d86567161bd3bd0d279bb4efc345986bb4863d"
+    },
+    {
+      "ad": "parca-58c1c68a6cb30e14.bin",
+      "boyut": 50331736,
+      "ozet": "58c1c68a6cb30e1472894c0866ae1fbb2376ff71a3fb754f9938731607d5477b"
+    },
+    {
+      "ad": "parca-8dae9e98df50085b.bin",
+      "boyut": 50331736,
+      "ozet": "8dae9e98df50085b18b9c2f7483c83f2d922a19f65e62253ce46df8939178788"
+    },
+    {
+      "ad": "parca-9e8cc9fa48185034.bin",
+      "boyut": 50331736,
+      "ozet": "9e8cc9fa4818503442d027da6e300302bbcd12e23ab1b52a253156ce7afeadfe"
+    },
+    {
+      "ad": "parca-f67798604b0792c0.bin",
+      "boyut": 50153011,
+      "ozet": "f67798604b0792c051fa457e8b375c93f6df2db71c0bc9fd321a58a71d228417"
+    },
+    {
+      "ad": "parca-5f33cb23bce04794.bin",
+      "boyut": 48302862,
+      "ozet": "5f33cb23bce04794ac7092a1fdb84d22278967725794f519bb0c1f9923baa54e"
+    },
+    {
+      "ad": "parca-f9dd3ec591851059.bin",
+      "boyut": 23696135,
+      "ozet": "f9dd3ec591851059bba0bbd10f196f134059b3dcead88212e676646d49a02c37"
+    },
+    {
+      "ad": "parca-4781fb72fceb67bb.bin",
+      "boyut": 47731910,
+      "ozet": "4781fb72fceb67bbe82f6c6b636b79a31770045ae3d50627b8662dc35eecd37a"
+    },
+    {
+      "ad": "parca-01636eb172083f93.bin",
+      "boyut": 46932545,
+      "ozet": "01636eb172083f93f2a4c0d68afc87e2e62fcbec3fc9f31c5358245a45a47e99"
+    },
+    {
+      "ad": "parca-08debf77713dd18a.bin",
+      "boyut": 49836268,
+      "ozet": "08debf77713dd18a6a510e807aa1ca3f620dddb3c9d9c68fe9f4633ee6f9ebd4"
+    },
+    {
+      "ad": "parca-19d1c34802321917.bin",
+      "boyut": 50335876,
+      "ozet": "19d1c348023219176d0ba5ce148876a87b2c598b95e2568cfa2ddc6e0b63daba"
+    },
+    {
+      "ad": "parca-caeafbd673cd0c1d.bin",
+      "boyut": 49276742,
+      "ozet": "caeafbd673cd0c1dc3a5cdb6097a1f425376f6918c5f79e4122fede8fe5fcbad"
+    },
+    {
+      "ad": "parca-ffe8ef311c538ea5.bin",
+      "boyut": 23067972,
+      "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
+    },
+    {
+      "ad": "parca-6e2a437740b60e27.bin",
+      "boyut": 6243352,
+      "ozet": "6e2a437740b60e27b3f2b7182d673781220a558a528efc7660411bfe797f69c4"
+    }
+  ],
+  "imza": "XEs5xpL+QAcufjUzNxoyG/h4pxCp+EAG9O9tHdcZ96dc+U+AkAmj0QAsb2BpX6VL1aYDn+RDl5lBPWL5gFbqDA=="
+}
