@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797267494,
-  "tarih": "2026-12-14",
-  "not": "Bar Studio",
+  "surum": 1797328748,
+  "tarih": "2026-12-15",
+  "not": "Bar Studio paketi.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -17,20 +17,20 @@
       "ozet": "8cdfcb56a21d6f63eba39190fe3fcfa778314c8dd0c420ccb954b7a2a23ed643"
     },
     {
-      "ad": "parca-1a89e41da926a1fd.bin",
-      "boyut": 49307993,
-      "ozet": "1a89e41da926a1fd32635a608f05cafd09b789abf8ec31f2b5a164bb6e6054e7"
+      "ad": "parca-a0cf2494c1ab5e5f.bin",
+      "boyut": 50343642,
+      "ozet": "a0cf2494c1ab5e5f7bfa76204fe83255ea31acd8f05e5821853304e0afc424d8"
     },
     {
-      "ad": "parca-db8f17c697d22b03.bin",
-      "boyut": 50306170,
-      "ozet": "db8f17c697d22b03a53ef11c7608baf956e8ec976c45528641123f429c149dff"
+      "ad": "parca-47b74ce729c65b4e.bin",
+      "boyut": 50309368,
+      "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-95d6444f900ce3c0.bin",
-      "boyut": 43812556,
-      "ozet": "95d6444f900ce3c072cd5231f43f176c388e20f4b94bab362d3f40351f12584e"
+      "ad": "parca-93b98c8cef7cca59.bin",
+      "boyut": 43889572,
+      "ozet": "93b98c8cef7cca5918e54c8e5633e90c491686c4cbd5dc695534992bce905193"
     }
   ],
-  "imza": "2YzZyaI9odAfjVfZT0qBNBqLczKvz7tN78O/YNLRX6SSdKQsLQTFgOvx8K+xHycm2TLjcllg25//nmNH8J1ABg=="
+  "imza": "HFpV00pFUGcDuVKA6C1XNNkjgC7Mzq124zos9xFmoALhafP2hsP2uQ+b6TuW+2SaMgb/xd3xmhVeyX4z9BFMDg=="
 }
