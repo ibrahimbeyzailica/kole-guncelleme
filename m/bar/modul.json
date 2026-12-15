@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797328748,
+  "surum": 1797331656,
   "tarih": "2026-12-15",
-  "not": "Bar Studio paketi.",
+  "not": "Bar iyileştirmeleri.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -32,5 +32,5 @@
       "ozet": "93b98c8cef7cca5918e54c8e5633e90c491686c4cbd5dc695534992bce905193"
     }
   ],
-  "imza": "HFpV00pFUGcDuVKA6C1XNNkjgC7Mzq124zos9xFmoALhafP2hsP2uQ+b6TuW+2SaMgb/xd3xmhVeyX4z9BFMDg=="
+  "imza": "i2Ca0KOjHIfPW8aUxH/1xIT5UojEeBf2O5NtofAFjQzvLcvIpr+OFPhmKB0DAA+d/oTUxFY6MRTrbwL8gGtZCA=="
 }
