@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797352590,
-  "tarih": "2026-12-15",
-  "not": "Bar için karanlık tema.",
+  "surum": 1797373853,
+  "tarih": "2026-12-16",
+  "not": "Bar: ön dişlerin palatinal yüzü de kalınlaşır; bar ayrıldıktan sonra zirkona fırçayla ekleme, çıkarma ve düzleştirme",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-a49dd191e541c9c8.bin",
-      "boyut": 43892438,
-      "ozet": "a49dd191e541c9c82f1bbadbdb038ec0a6af9d28aa0835d8180d519277e8193d"
+      "ad": "parca-79fb7eb8aa56596a.bin",
+      "boyut": 43982539,
+      "ozet": "79fb7eb8aa56596a2e59f38fad89a6b3b2d28a4e51a4459dde216eae39653167"
     }
   ],
-  "imza": "JIf5uwcnGpJkDc6K7y+w3b10dmUTTLOLCLUBk5OuA5L/Q4O6NJg6MYAv7XMe7TKH5MqSot9oXpmf/daCaws9DA=="
+  "imza": "rRrGI/dj68D+uncqGSqwChyqPcXsg8hwHSHOYh4u/TcCsJk9qhrdj5rti+NYdnwJIDwxExb5RSpzYyrJRLWHAQ=="
 }
