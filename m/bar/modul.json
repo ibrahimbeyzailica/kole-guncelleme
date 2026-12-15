@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797338782,
+  "surum": 1797352590,
   "tarih": "2026-12-15",
-  "not": "Bar: açılış tek aşama — giriş yönü, bitim hattı ve kesim tek sayaçla, kesim hemen başlar.",
+  "not": "Bar için karanlık tema.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-0d629b3c234680a7.bin",
-      "boyut": 43912689,
-      "ozet": "0d629b3c234680a7ccf70f4586aad4c16288cfea43ca15b6e25daa49ce2847e9"
+      "ad": "parca-a49dd191e541c9c8.bin",
+      "boyut": 43892438,
+      "ozet": "a49dd191e541c9c82f1bbadbdb038ec0a6af9d28aa0835d8180d519277e8193d"
     }
   ],
-  "imza": "TjuoNXe8mV/l8+2cCb431u1vTS7vWP9ECAhhdxq254fi/4TUvyfX4fdi0D49bruKwrafyDc7izYE5pEG9W7NDQ=="
+  "imza": "JIf5uwcnGpJkDc6K7y+w3b10dmUTTLOLCLUBk5OuA5L/Q4O6NJg6MYAv7XMe7TKH5MqSot9oXpmf/daCaws9DA=="
 }
