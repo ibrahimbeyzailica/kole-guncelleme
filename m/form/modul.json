@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797358863,
+  "surum": 1797361333,
   "tarih": "2026-12-15",
-  "not": "Form için karanlık tema.",
+  "not": "Form: exocad'e ekle sayfasında altı açık STL kapatılır, işaretler elle düzeltilir, şablondan diş formu oluşturulur; karanlık tema korunur.",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-fa7859104df286c3.bin",
-      "boyut": 6245109,
-      "ozet": "fa7859104df286c3e8cc78dc5fed289e1155ce2e34290db26db1958df695a348"
+      "ad": "parca-cf31b0604c9d22a5.bin",
+      "boyut": 6356008,
+      "ozet": "cf31b0604c9d22a57954f8e6126f81f3c92e3e176bef991ce31797287e5b80dd"
     }
   ],
-  "imza": "U/TuPgWsnuZhkp8mDLcWZVHaxAoBTCAGKy3xQMQ7SvKR+twtRmxuJghMKY87GhpNEoqWgKTh1cHrYUqHfc6SCQ=="
+  "imza": "UeHjBWxZzdF8xDffZ1oBS4iHrY1+ifi7r7l9wzdifEkupKRvMhmvh5HszrL3OqwELr5tqlGU5/VhPMbaPjZyAQ=="
 }
