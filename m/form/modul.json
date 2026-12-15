@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797342744,
+  "surum": 1797358863,
   "tarih": "2026-12-15",
-  "not": "Hattı çiz: hat artık çizdiğiniz yerden geçer, eski kenara geri yapışmaz. Uygulanamayan çizginin nedeni ekranda yazar.",
+  "not": "Form için karanlık tema.",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-af5f2458530481fc.bin",
-      "boyut": 6253708,
-      "ozet": "af5f2458530481fc37993e2ca0f4b52b91a42c550e8a7ba4f0a7ba18be875fd4"
+      "ad": "parca-fa7859104df286c3.bin",
+      "boyut": 6245109,
+      "ozet": "fa7859104df286c3e8cc78dc5fed289e1155ce2e34290db26db1958df695a348"
     }
   ],
-  "imza": "mc9OXBDOhInO/jOov5MDugok3z5KswmTffx2y11TLyOmgEI/r3tI+dqA7lkovo4+ghBqvD07uU3p1PIl7ETVAQ=="
+  "imza": "U/TuPgWsnuZhkp8mDLcWZVHaxAoBTCAGKy3xQMQ7SvKR+twtRmxuJghMKY87GhpNEoqWgKTh1cHrYUqHfc6SCQ=="
 }
