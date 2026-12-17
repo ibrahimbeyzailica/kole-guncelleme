@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797497361,
+  "surum": 1797522685,
   "tarih": "2026-12-17",
-  "not": "Bar ekranı sadeleşti.",
+  "not": "Bar oturma konisini metalde tutar.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-3526937ccb0731da.bin",
-      "boyut": 44017543,
-      "ozet": "3526937ccb0731da606008d5276a3df906545b3229d1fc460f3eb6b494196dab"
+      "ad": "parca-fb65e7ddbd68949a.bin",
+      "boyut": 44018927,
+      "ozet": "fb65e7ddbd68949a90f21f37ca7145c2787adb390dcca18f58ff670266b1136b"
     }
   ],
-  "imza": "pu4ISDePd1VFkVRH/Y3EaFYuu+ylxxvRkMMS0Wkn63LNUvzRbTKZTX5TY+bXxO8dUvZkZowh3uaio5VFHHePBQ=="
+  "imza": "IneX7A7kGjLQZ/otE8NP2q9HuZYOkNt3J/9JjNDRVnVTO8G1bwAcuOPWtrnz43x+/IarXvwFEvPYmAy1MAEpBw=="
 }
