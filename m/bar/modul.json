@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797522685,
-  "tarih": "2026-12-17",
-  "not": "Bar oturma konisini metalde tutar.",
+  "surum": 1797634168,
+  "tarih": "2026-12-19",
+  "not": "Bar Studio: beş adımlı iş akışı. Her adım kendi sahnesini, araçlarını ve yönlendirmesini getirir.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-fb65e7ddbd68949a.bin",
-      "boyut": 44018927,
-      "ozet": "fb65e7ddbd68949a90f21f37ca7145c2787adb390dcca18f58ff670266b1136b"
+      "ad": "parca-0661dfa58293ce09.bin",
+      "boyut": 44032564,
+      "ozet": "0661dfa58293ce0927348812698a922d43c70bad7dcee0439f5a612320567487"
     }
   ],
-  "imza": "IneX7A7kGjLQZ/otE8NP2q9HuZYOkNt3J/9JjNDRVnVTO8G1bwAcuOPWtrnz43x+/IarXvwFEvPYmAy1MAEpBw=="
+  "imza": "SgCw8neT0EJcczvNHR+/wFYmZ+WAm6l8LhAhWNTmVonRvxQGQnRJ8pSIGfdQhTJYrGSrQl2oHpSbP2kyL8jICg=="
 }
