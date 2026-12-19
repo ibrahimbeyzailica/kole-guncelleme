@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797522643,
-  "tarih": "2026-12-17",
-  "not": "Form: bırakınca çizgi kalır ve ayarlanır; lavanta/doğal diş rengi; oluk ve kesişme düzeltmeleri.",
+  "surum": 1797658790,
+  "tarih": "2026-12-19",
+  "not": "Biçim araçlarının düğmelerinde renkli semboller.",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-927fd7d0883e7908.bin",
-      "boyut": 6389849,
-      "ozet": "927fd7d0883e7908d992ca0250deb893dfd9740778f3f6feeefa876fb6020efa"
+      "ad": "parca-6deba5a7dc0e1686.bin",
+      "boyut": 6393990,
+      "ozet": "6deba5a7dc0e16866b03d0b9191a6abdbf74889a7691cdf8e3d3ee03fe38e0d4"
     }
   ],
-  "imza": "d0dDy0ScAkPlyjUhonzeaOTdSdfIxfbrzmYlD6hYVVTa/FFWuw6dfRubVLHBaAF+FYvFJfqRQfrGLHsO6rOnBQ=="
+  "imza": "DCbmSWcpe2w72DU+eU+S37JOOQCY3rAVC6gXZu53ge7gwjQj7oz8OY3+IoZXQMIRCXcSIHHuZFj6q+7Ajk/YBw=="
 }
