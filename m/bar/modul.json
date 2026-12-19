@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797677115,
+  "surum": 1797686713,
   "tarih": "2026-12-19",
-  "not": "Daha az uyarı: programın yaptığı ve görünmeyen satırlar Notlar'a iner; uyarı şeritte ve adımda",
+  "not": "Bar Studio: zirkon fırçası hızlandı, otomatik kalınlaştırma kalktı, Vida deliği aracı, Ayrık görünüm.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-866631b9719facb1.bin",
-      "boyut": 44036917,
-      "ozet": "866631b9719facb10f35bafcd79171d0a6b7905d60b512f4d0ed18e0b43c7024"
+      "ad": "parca-704a7c57ca2627d6.bin",
+      "boyut": 44053440,
+      "ozet": "704a7c57ca2627d65395323d06a8ee020f3369df3b87a8cd1963c4c8aa7f7b30"
     }
   ],
-  "imza": "kYPtyEKBs03fMl2+CIeSgpTxlfXBpt7hhPxqKHa3WyPx3P6PBmPinCnCyJj9Oa4q7z1cDZ/S+8ZgxpfWPbbKBQ=="
+  "imza": "syoR9Opl6KITcBKbDzD+DIVsYjj8uJWOJelcTsxIwP4sVGgg6uGvdXN6rHismYmWWdR/1BdTOy4tk83dv1gGDg=="
 }
