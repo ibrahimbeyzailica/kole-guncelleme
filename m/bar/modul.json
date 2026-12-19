@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797663595,
+  "surum": 1797677115,
   "tarih": "2026-12-19",
-  "not": "Bar Studio: her uyarı düzeltildiği adıma götürür; uyarılı adım şeritte kırmızı görünür.",
+  "not": "Daha az uyarı: programın yaptığı ve görünmeyen satırlar Notlar'a iner; uyarı şeritte ve adımda",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-4cc05fdfcc3d611d.bin",
-      "boyut": 44036565,
-      "ozet": "4cc05fdfcc3d611d999db6552cdf8350c68d0d958261bc2b93dc7796c803f25c"
+      "ad": "parca-866631b9719facb1.bin",
+      "boyut": 44036917,
+      "ozet": "866631b9719facb10f35bafcd79171d0a6b7905d60b512f4d0ed18e0b43c7024"
     }
   ],
-  "imza": "WGHI1waxxMWCoheZ5Kd2lHScMg20I15dNVF6zAwCTNtn12ik+fUh/Gpx2nejC3xAvn46EGsYcaLTXSsV+ugXBw=="
+  "imza": "kYPtyEKBs03fMl2+CIeSgpTxlfXBpt7hhPxqKHa3WyPx3P6PBmPinCnCyJj9Oa4q7z1cDZ/S+8ZgxpfWPbbKBQ=="
 }
