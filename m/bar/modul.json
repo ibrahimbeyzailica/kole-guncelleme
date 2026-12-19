@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797686713,
-  "tarih": "2026-12-19",
-  "not": "Bar Studio: zirkon fırçası hızlandı, otomatik kalınlaştırma kalktı, Vida deliği aracı, Ayrık görünüm.",
+  "surum": 1797721255,
+  "tarih": "2026-12-20",
+  "not": "Kesim elle çizilen hatta oturur; açılışta yalnız model; Vida deliği aracı tek yan ve elle ayarlı kalınlık; Düzelt/Çıkar elle ekleneni geri alır; Ekle kenarda yumuşak",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-704a7c57ca2627d6.bin",
-      "boyut": 44053440,
-      "ozet": "704a7c57ca2627d65395323d06a8ee020f3369df3b87a8cd1963c4c8aa7f7b30"
+      "ad": "parca-0f08a0795423013a.bin",
+      "boyut": 44061888,
+      "ozet": "0f08a0795423013a74f9b337a3e1bd0178844ecba0106ef78812afeef9ead4e3"
     }
   ],
-  "imza": "syoR9Opl6KITcBKbDzD+DIVsYjj8uJWOJelcTsxIwP4sVGgg6uGvdXN6rHismYmWWdR/1BdTOy4tk83dv1gGDg=="
+  "imza": "GEm3YjZJRsagfkDpwtgMEBVfmye3eZvVzLMmtPymEyxAzR6uFmhKP3e1SDYdp43QXILy9k8qO6ZZzaynw1VvBw=="
 }
