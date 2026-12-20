@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797658790,
-  "tarih": "2026-12-19",
-  "not": "Biçim araçlarının düğmelerinde renkli semboller.",
+  "surum": 1797793225,
+  "tarih": "2026-12-20",
+  "not": "Form Studio paketi.",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-6deba5a7dc0e1686.bin",
-      "boyut": 6393990,
-      "ozet": "6deba5a7dc0e16866b03d0b9191a6abdbf74889a7691cdf8e3d3ee03fe38e0d4"
+      "ad": "parca-20440c33efab4d4d.bin",
+      "boyut": 6407131,
+      "ozet": "20440c33efab4d4d1c377cc38c840ae0054630e79242686e9fe4580df70f8acc"
     }
   ],
-  "imza": "DCbmSWcpe2w72DU+eU+S37JOOQCY3rAVC6gXZu53ge7gwjQj7oz8OY3+IoZXQMIRCXcSIHHuZFj6q+7Ajk/YBw=="
+  "imza": "mfU7zNNNs5Erp/iOLtL/5/W7GtfloYESQbZ1Qx7k21jyP0zKBupqnpB+tTHylKQWpqEjYrmAr89/lS0z1ID5DQ=="
 }
