@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797797373,
-  "tarih": "2026-12-20",
-  "not": "Vida deliği dört tutamakla temiz yükselir; zirkon Ekle pürüzsüz; Düzelt 1,4 sınırına takılmaz ve düzeltince ekran kendi kendine değişmez; her adımın uyarıları kendi panelinde",
+  "surum": 1797807099,
+  "tarih": "2026-12-21",
+  "not": "Derinlik gölgesi (girintiler koyulaşır, ışık dört yönden); vida deliği kalkışı çentikli ağızda ve bir yanı sorunlu deliklerde artık kısılmaz",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-fca14958fc548b9c.bin",
-      "boyut": 44099266,
-      "ozet": "fca14958fc548b9c81f4dbcd4a30313dc56d9f4d05cfe638b367e900ad8a20e3"
+      "ad": "parca-c982b17d8f519bb9.bin",
+      "boyut": 44122074,
+      "ozet": "c982b17d8f519bb91a0407089bb7daf4bcd2dd41daf6592eea90a66b6777b635"
     }
   ],
-  "imza": "83OAihSPYxLVWm15wYktVIHfVoUqsPInrQc0z04RVymYQNGBM+GJrW1qL5BjmEuN/mTs73RAmiZ2eI7ts0o3DA=="
+  "imza": "iaR7p6ZYRqL74xHjPyA5qpg86HZXU+CIouspDGAr9lghaCVQcVn060XNF1ZpW9t1lXeFSr2MGIympTzP5QFfAw=="
 }
