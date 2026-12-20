@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797721255,
+  "surum": 1797797373,
   "tarih": "2026-12-20",
-  "not": "Kesim elle çizilen hatta oturur; açılışta yalnız model; Vida deliği aracı tek yan ve elle ayarlı kalınlık; Düzelt/Çıkar elle ekleneni geri alır; Ekle kenarda yumuşak",
+  "not": "Vida deliği dört tutamakla temiz yükselir; zirkon Ekle pürüzsüz; Düzelt 1,4 sınırına takılmaz ve düzeltince ekran kendi kendine değişmez; her adımın uyarıları kendi panelinde",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-0f08a0795423013a.bin",
-      "boyut": 44061888,
-      "ozet": "0f08a0795423013a74f9b337a3e1bd0178844ecba0106ef78812afeef9ead4e3"
+      "ad": "parca-fca14958fc548b9c.bin",
+      "boyut": 44099266,
+      "ozet": "fca14958fc548b9c81f4dbcd4a30313dc56d9f4d05cfe638b367e900ad8a20e3"
     }
   ],
-  "imza": "GEm3YjZJRsagfkDpwtgMEBVfmye3eZvVzLMmtPymEyxAzR6uFmhKP3e1SDYdp43QXILy9k8qO6ZZzaynw1VvBw=="
+  "imza": "83OAihSPYxLVWm15wYktVIHfVoUqsPInrQc0z04RVymYQNGBM+GJrW1qL5BjmEuN/mTs73RAmiZ2eI7ts0o3DA=="
 }
