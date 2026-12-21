@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797793225,
-  "tarih": "2026-12-20",
-  "not": "Form Studio paketi.",
+  "surum": 1797886211,
+  "tarih": "2026-12-21",
+  "not": "Diş 0,2 mm altına incelince işlem geri alınmaz, yalnız uyarı çıkar",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-20440c33efab4d4d.bin",
-      "boyut": 6407131,
-      "ozet": "20440c33efab4d4d1c377cc38c840ae0054630e79242686e9fe4580df70f8acc"
+      "ad": "parca-e6bbe0102248e5fe.bin",
+      "boyut": 6407474,
+      "ozet": "e6bbe0102248e5fe4f6e931b335e68bc6414a820f39db6519f2295f6e1b0426e"
     }
   ],
-  "imza": "mfU7zNNNs5Erp/iOLtL/5/W7GtfloYESQbZ1Qx7k21jyP0zKBupqnpB+tTHylKQWpqEjYrmAr89/lS0z1ID5DQ=="
+  "imza": "pMIkAHXBXAxj2ra6gkRMkRMxBGpzIfFHSau2v5biaS+VohpumDQ4uqSFXAys48I5jsTBTDBSWkBXUkBKzH0mAg=="
 }
