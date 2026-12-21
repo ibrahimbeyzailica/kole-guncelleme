@@ -2,9 +2,9 @@
   "v": 2,
   "kimlik": "form",
   "bolum": "form",
-  "surum": 1797886211,
-  "tarih": "2026-12-21",
-  "not": "Diş 0,2 mm altına incelince işlem geri alınmaz, yalnız uyarı çıkar",
+  "surum": 1797890580,
+  "tarih": "2026-12-22",
+  "not": "Form: diş görünüm seçici (Altın, Doğal diş, Zirkon, Mavi mum, Alçı, Lavanta).",
   "kaynak": "https://github.com/ibrahimbeyzailica/kole-guncelleme/releases/download/form-parcalar",
   "parcalar": [
     {
@@ -683,10 +683,10 @@
       "ozet": "ffe8ef311c538ea5fe99eea23b7ee74e894973e65686d643ea502189fdd0aa8a"
     },
     {
-      "ad": "parca-e6bbe0102248e5fe.bin",
-      "boyut": 6407474,
-      "ozet": "e6bbe0102248e5fe4f6e931b335e68bc6414a820f39db6519f2295f6e1b0426e"
+      "ad": "parca-3bb9607072fa4c79.bin",
+      "boyut": 6417277,
+      "ozet": "3bb9607072fa4c791bae4dc2e3cdf6a621b1dbb396e1419a6b0a54fabd8689e7"
     }
   ],
-  "imza": "pMIkAHXBXAxj2ra6gkRMkRMxBGpzIfFHSau2v5biaS+VohpumDQ4uqSFXAys48I5jsTBTDBSWkBXUkBKzH0mAg=="
+  "imza": "Wa6C00t9ytCDrQOtFQ23qt1PaDP+BcvDj/8JdWzYdzMr2GMGuARog/2cU+CkHcUFW+PWIAMC8jRRwkyjfqhOCA=="
 }
