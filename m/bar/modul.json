@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797941070,
+  "surum": 1797953654,
   "tarih": "2026-12-22",
-  "not": "Ayırmadan önce wax-up'a ekleme, içini görme, kırmızıyı otomatik ört",
+  "not": "Renk haritası yerine 1,4 mm saydam halı (yalnız wax-up'ta Ekle seçiliyken); wax-up'ta Vida deliği aracı, zirkondakiyle aynı ayarlar",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-80732cbe40d31380.bin",
-      "boyut": 44152297,
-      "ozet": "80732cbe40d313802b4ea8a964695b1c12d46dd831ae9fa382d75c3ab8de300c"
+      "ad": "parca-bce431a40d892457.bin",
+      "boyut": 44170039,
+      "ozet": "bce431a40d8924577b5b4ca41483d0117f782c900e3ea8fc68c453bf715a3a36"
     }
   ],
-  "imza": "HVzphlIegnYpof3+72Qpm/tWhDcIgVkUWuQompPc+uG0F91k6U0L+W9tBpJqJvCtWZPTldwop0/rHvccPNawAQ=="
+  "imza": "4srvnLnlGD0aEQPd4sgbJ8n3VhmXbWAcpOqIAQkMajIy4l6gH0InWZQEhRKylF9Gd9n/nn+5UXL+R7FYw9weBA=="
 }
