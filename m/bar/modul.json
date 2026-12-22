@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797953654,
+  "surum": 1797958821,
   "tarih": "2026-12-22",
-  "not": "Renk haritası yerine 1,4 mm saydam halı (yalnız wax-up'ta Ekle seçiliyken); wax-up'ta Vida deliği aracı, zirkondakiyle aynı ayarlar",
+  "not": "Bar profili B: tepe dişlerin düzlemine paralel, yan yüzler giriş yönünde",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-bce431a40d892457.bin",
-      "boyut": 44170039,
-      "ozet": "bce431a40d8924577b5b4ca41483d0117f782c900e3ea8fc68c453bf715a3a36"
+      "ad": "parca-30372277bc0ca460.bin",
+      "boyut": 44172451,
+      "ozet": "30372277bc0ca460ec2997205e607250516831e3cb889aad096262327eb1f9bc"
     }
   ],
-  "imza": "4srvnLnlGD0aEQPd4sgbJ8n3VhmXbWAcpOqIAQkMajIy4l6gH0InWZQEhRKylF9Gd9n/nn+5UXL+R7FYw9weBA=="
+  "imza": "o/HJc4H6O4UA8xAj9Ad/uQ3F/j39EB5MgqDZziYjNDAl9lJJpmQvyQ3ECGoWqWmHAmJEseXNj7OWw40vZG2YAg=="
 }
