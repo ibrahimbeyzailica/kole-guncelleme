@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797958821,
-  "tarih": "2026-12-22",
-  "not": "Bar profili B: tepe dişlerin düzlemine paralel, yan yüzler giriş yönünde",
+  "surum": 1797976170,
+  "tarih": "2026-12-23",
+  "not": "Yeni akış: Bitim hattı → Giriş yönü → Bar profili → Zirkon kalınlığı → Sonuç. Her adım onaylanınca sonrakine geçilir; her adımda yalnız kendi ayarları. Frezler Ø1,0 başlar.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-30372277bc0ca460.bin",
-      "boyut": 44172451,
-      "ozet": "30372277bc0ca460ec2997205e607250516831e3cb889aad096262327eb1f9bc"
+      "ad": "parca-16d2865a6b4687ff.bin",
+      "boyut": 44177206,
+      "ozet": "16d2865a6b4687ffa9b527ff7fc24494cb367fa7490927999f9639b208d29fa2"
     }
   ],
-  "imza": "o/HJc4H6O4UA8xAj9Ad/uQ3F/j39EB5MgqDZziYjNDAl9lJJpmQvyQ3ECGoWqWmHAmJEseXNj7OWw40vZG2YAg=="
+  "imza": "u8WP/0qtl5uAJQONLnk4qdJuKw/VBn3RmPx2SBhL/nacn18OnJa/DAthiSGqkkItgxP/7D92xCE+nAIwraa5CA=="
 }
