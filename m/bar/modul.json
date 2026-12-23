@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1798011469,
+  "surum": 1798041227,
   "tarih": "2026-12-23",
-  "not": "Wax-up'ta Ekle, Çıkar, Düzelt ve Vida deliği artık zirkondakiyle aynı çalışır. Sağdaki araç çubuğu kalktı, araçlar adıma göre değişir. Görünümler: Genel, Arkadan, Önden, Röntgen, Ayrık.",
+  "not": "Bar sınırı düz, baca çentiği dolu, saydam wax-up içini gösterir, diş arası mağara Ekle/Düzelt ile kapanır, araçlar daha hızlı.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-3b29599ed33bb648.bin",
-      "boyut": 44172058,
-      "ozet": "3b29599ed33bb648a58acfb94c7493974e4aecea004607f129f3fedff4442a7f"
+      "ad": "parca-91c0db5f76b2936b.bin",
+      "boyut": 44200149,
+      "ozet": "91c0db5f76b2936baae0d753bf5a50015ed3817d594a19cdc0bd74fa9d373054"
     }
   ],
-  "imza": "VJh4cHdHjx1DzwHn0WuCRgKhqiz93WdCmVOT60dnS7qA4/FljOoyZFQm1b/Ft79yduyG8npPE0BVaHpKJQHQCA=="
+  "imza": "1tANJWgiBjpVCEAbamj7kLy51YO49kAseGNTj2UGGW16y0U9uRMPwpkrbumfIooXIu5Vp+hPi9z8D3mFL4s9Ag=="
 }
