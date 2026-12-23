@@ -2,9 +2,9 @@
   "v": 1,
   "kimlik": "bar",
   "bolum": "bar",
-  "surum": 1797976170,
+  "surum": 1798011469,
   "tarih": "2026-12-23",
-  "not": "Yeni akış: Bitim hattı → Giriş yönü → Bar profili → Zirkon kalınlığı → Sonuç. Her adım onaylanınca sonrakine geçilir; her adımda yalnız kendi ayarları. Frezler Ø1,0 başlar.",
+  "not": "Wax-up'ta Ekle, Çıkar, Düzelt ve Vida deliği artık zirkondakiyle aynı çalışır. Sağdaki araç çubuğu kalktı, araçlar adıma göre değişir. Görünümler: Genel, Arkadan, Önden, Röntgen, Ayrık.",
   "parcalar": [
     {
       "ad": "parca-8dfd0eb78e2481d4.bin",
@@ -27,10 +27,10 @@
       "ozet": "47b74ce729c65b4e5eb4ba3feafa4c853a5e735682161a2cbed052e9b69b3b0a"
     },
     {
-      "ad": "parca-16d2865a6b4687ff.bin",
-      "boyut": 44177206,
-      "ozet": "16d2865a6b4687ffa9b527ff7fc24494cb367fa7490927999f9639b208d29fa2"
+      "ad": "parca-3b29599ed33bb648.bin",
+      "boyut": 44172058,
+      "ozet": "3b29599ed33bb648a58acfb94c7493974e4aecea004607f129f3fedff4442a7f"
     }
   ],
-  "imza": "u8WP/0qtl5uAJQONLnk4qdJuKw/VBn3RmPx2SBhL/nacn18OnJa/DAthiSGqkkItgxP/7D92xCE+nAIwraa5CA=="
+  "imza": "VJh4cHdHjx1DzwHn0WuCRgKhqiz93WdCmVOT60dnS7qA4/FljOoyZFQm1b/Ft79yduyG8npPE0BVaHpKJQHQCA=="
 }
